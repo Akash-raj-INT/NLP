@@ -1,4 +1,6 @@
-# Emotion Classification Streamlit App
+# Emotion Classification Streamlit App 
+
+# Live: https://akash-raj-int-nlp-app-upload-local-files-btoply.streamlit.app/
 
 ## Overview
 A small demo project that trains a TF‑IDF + Multinomial Naive Bayes classifier to predict emotions from short texts, and exposes a simple Streamlit web UI for interactive prediction.
